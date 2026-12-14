@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Woolen shawl illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8EDF5"/><stop offset="1" stop-color="#CBD6E8"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<ellipse cx="200" cy="352" rx="120" ry="10" fill="#2F4A7A" opacity=".12"/>
+<g fill="#FFFFFF" fill-opacity=".85" stroke="#2F4A7A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M84 104 H316 L296 300 H104 Z"/><path d="M120 104 L110 300 M160 104 L152 300 M200 104 V300 M240 104 L248 300 M280 104 L290 300" fill="none"/><path d="M104 300 v26 M128 300 v26 M152 300 v26 M176 300 v26 M200 300 v26 M224 300 v26 M248 300 v26 M272 300 v26 M296 300 v26" fill="none"/></g>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#2F4A7A" opacity=".8">Woolen shawl</text>
+</svg>

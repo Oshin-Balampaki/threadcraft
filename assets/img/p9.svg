@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Kids sweater illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9EAF6"/><stop offset="1" stop-color="#CBCDEA"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<ellipse cx="200" cy="352" rx="120" ry="10" fill="#40449A" opacity=".12"/>
+<g fill="#FFFFFF" fill-opacity=".85" stroke="#40449A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M146 130 L180 114 Q200 132 220 114 L254 130 L292 172 L264 200 L250 188 L250 312 L150 312 L150 188 L136 200 L108 172 Z"/></g>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#40449A" opacity=".8">Kids sweater</text>
+</svg>

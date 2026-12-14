@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Hemp kurta illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EDE9E0"/><stop offset="1" stop-color="#D9D1BE"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<ellipse cx="200" cy="352" rx="120" ry="10" fill="#5A4E2F" opacity=".12"/>
+<g fill="#FFFFFF" fill-opacity=".85" stroke="#5A4E2F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M128 100 L172 78 Q200 104 228 78 L272 100 L322 150 L286 186 L266 168 L266 332 L134 332 L134 168 L114 186 L78 150 Z"/><path d="M200 104 V332" fill="none"/></g>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#5A4E2F" opacity=".8">Hemp kurta</text>
+</svg>
