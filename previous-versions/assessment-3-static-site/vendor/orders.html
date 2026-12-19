@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Orders | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <script src="../assets/js/data.js">
+  </script>
+  <script src="../assets/js/static.js">
+  </script>
+  <script defer="" src="../assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-vendor" data-page="orders" data-require="vendor">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="dashboard.html">
+     Thread
+     <span>
+      Craft
+     </span>
+     <small>
+      Vendor
+     </small>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a href="dashboard.html">
+        Dashboard
+       </a>
+      </li>
+      <li>
+       <a href="products.html">
+        My Products
+       </a>
+      </li>
+      <li>
+       <a href="product-form.html">
+        Add Product
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="orders.html">
+        Orders
+       </a>
+      </li>
+      <li>
+       <a href="reports.html">
+        Reports
+       </a>
+      </li>
+      <li>
+       <a href="profile.html">
+        Business
+       </a>
+      </li>
+      <li>
+       <a href="../index.html">
+        View store
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small" data-logout="" href="login.html">
+        Log out
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    Orders
+   </h1>
+   <form aria-label="Filter orders" class="filter-bar" data-static="demo" method="get">
+    <div>
+     <label for="status">
+      Status
+     </label>
+     <select id="status" name="status">
+      <option value="">
+       All orders
+      </option>
+      <option value="pending">
+       Pending
+      </option>
+      <option value="accepted">
+       Accepted
+      </option>
+      <option value="ready">
+       Ready
+      </option>
+      <option value="shipped">
+       Shipped
+      </option>
+      <option value="delivered">
+       Delivered
+      </option>
+      <option value="discarded">
+       Discarded
+      </option>
+     </select>
+    </div>
+    <button class="btn" type="submit">
+     Filter
+    </button>
+   </form>
+   <div class="table-wrap">
+    <table>
+     <caption class="sr-only">
+      Orders for your products
+     </caption>
+     <thead>
+      <tr>
+       <th scope="col">
+        Order
+       </th>
+       <th scope="col">
+        Customer
+       </th>
+       <th scope="col">
+        Items
+       </th>
+       <th scope="col">
+        Method
+       </th>
+       <th scope="col">
+        Total
+       </th>
+       <th scope="col">
+        Status
+       </th>
+       <th scope="col">
+        Action
+       </th>
+      </tr>
+     </thead>
+     <tbody>
+      <tr>
+       <td>
+        #9
+        <br/>
+        <span class="muted small">
+         05 Dec 2026
+        </span>
+       </td>
+       <td>
+        Rohan Thapa
+        <br/>
+        <span class="muted small">
+         9833333333
+        </span>
+       </td>
+       <td>
+        2 × Cotton Kurti
+        <br/>
+       </td>
+       <td>
+        Delivery
+        <br/>
+        <span class="muted small">
+         Kupondole, Lalitpur
+        </span>
+       </td>
+       <td>
+        Rs. 2,400.00
+       </td>
+       <td>
+        <span class="badge badge-pending">
+         Awaiting vendor
+        </span>
+       </td>
+       <td class="row-actions">
+        <form data-static="demo" method="post">
+         <input name="order_id" type="hidden" value="9"/>
+         <input name="to" type="hidden" value="accepted"/>
+         <button class="btn btn-small" type="submit">
+          Accept
+         </button>
+        </form>
+        <form data-confirm="Discard order #9? The customer will be notified." data-static="demo" method="post">
+         <input name="order_id" type="hidden" value="9"/>
+         <input name="to" type="hidden" value="discarded"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Discard
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td>
+        #7
+        <br/>
+        <span class="muted small">
+         03 Dec 2026
+        </span>
+       </td>
+       <td>
+        Aarav Sharma
+        <br/>
+        <span class="muted small">
+         9811111111
+        </span>
+       </td>
+       <td>
+        1 × Embroidered Dupatta
+        <br/>
+       </td>
+       <td>
+        Delivery
+        <br/>
+        <span class="muted small">
+         Baneshwor, Kathmandu
+        </span>
+       </td>
+       <td>
+        Rs. 2,500.00
+       </td>
+       <td>
+        <span class="badge badge-accepted">
+         Vendor accepted
+        </span>
+       </td>
+       <td class="row-actions">
+        <form data-static="demo" method="post">
+         <input name="order_id" type="hidden" value="7"/>
+         <input name="to" type="hidden" value="ready"/>
+         <button class="btn btn-small" type="submit">
+          Mark ready
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td>
+        #11
+        <br/>
+        <span class="muted small">
+         30 Nov 2026
+        </span>
+       </td>
+       <td>
+        Sita Gurung
+        <br/>
+        <span class="muted small">
+         9822222222
+        </span>
+       </td>
+       <td>
+        1 × Handloom Dhaka Saree
+        <br/>
+       </td>
+       <td>
+        Delivery
+        <br/>
+        <span class="muted small">
+         Tinkune, Kathmandu
+        </span>
+       </td>
+       <td>
+        Rs. 3,500.00
+       </td>
+       <td>
+        <span class="badge badge-discarded">
+         Discarded by vendor
+        </span>
+       </td>
+       <td class="row-actions">
+       </td>
+      </tr>
+      <tr>
+       <td>
+        #4
+        <br/>
+        <span class="muted small">
+         27 Nov 2026
+        </span>
+       </td>
+       <td>
+        Sita Gurung
+        <br/>
+        <span class="muted small">
+         9822222222
+        </span>
+       </td>
+       <td>
+        1 × Woolen Shawl
+        <br/>
+        1 × Dhaka Topi
+        <br/>
+       </td>
+       <td>
+        Delivery
+        <br/>
+        <span class="muted small">
+         Tinkune, Kathmandu
+        </span>
+       </td>
+       <td>
+        Rs. 2,850.00
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Delivered
+        </span>
+       </td>
+       <td class="row-actions">
+       </td>
+      </tr>
+      <tr>
+       <td>
+        #1
+        <br/>
+        <span class="muted small">
+         01 Nov 2026
+        </span>
+       </td>
+       <td>
+        Aarav Sharma
+        <br/>
+        <span class="muted small">
+         9811111111
+        </span>
+       </td>
+       <td>
+        1 × Handloom Dhaka Saree
+        <br/>
+        1 × Cotton Kurti
+        <br/>
+       </td>
+       <td>
+        Delivery
+        <br/>
+        <span class="muted small">
+         Baneshwor, Kathmandu
+        </span>
+       </td>
+       <td>
+        Rs. 4,700.00
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Delivered
+        </span>
+       </td>
+       <td class="row-actions">
+       </td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="../privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

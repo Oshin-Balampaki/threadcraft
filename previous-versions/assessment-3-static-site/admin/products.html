@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Manage products | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <script src="../assets/js/data.js">
+  </script>
+  <script src="../assets/js/static.js">
+  </script>
+  <script defer="" src="../assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-admin" data-page="products" data-require="admin">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="dashboard.html">
+     Thread
+     <span>
+      Craft
+     </span>
+     <small>
+      Admin
+     </small>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a href="dashboard.html">
+        Dashboard
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="products.html">
+        Products
+       </a>
+      </li>
+      <li>
+       <a href="orders.html">
+        Orders
+       </a>
+      </li>
+      <li>
+       <a href="reports.html">
+        Reports
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small" data-logout="" href="login.html">
+        Log out
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    All products
+   </h1>
+   <div class="table-wrap">
+    <table>
+     <caption class="sr-only">
+      Every product on the platform
+     </caption>
+     <thead>
+      <tr>
+       <th scope="col">
+        Product
+       </th>
+       <th scope="col">
+        Vendor
+       </th>
+       <th scope="col">
+        Category
+       </th>
+       <th scope="col">
+        Price
+       </th>
+       <th scope="col">
+        Stock
+       </th>
+       <th scope="col">
+        Status
+       </th>
+       <th scope="col">
+        Action
+       </th>
+      </tr>
+     </thead>
+     <tbody>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p4.svg" width="56"/>
+        <span>
+         Cotton Kurti
+        </span>
+       </td>
+       <td>
+        Himalayan Weaves Studio
+       </td>
+       <td>
+        Women
+       </td>
+       <td>
+        Rs. 1,200.00
+       </td>
+       <td>
+        25
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="4"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p2.svg" width="56"/>
+        <span>
+         Dhaka Topi
+        </span>
+       </td>
+       <td>
+        Himalayan Weaves Studio
+       </td>
+       <td>
+        Accessories
+       </td>
+       <td>
+        Rs. 650.00
+       </td>
+       <td>
+        30
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="2"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p5.svg" width="56"/>
+        <span>
+         Embroidered Dupatta
+        </span>
+       </td>
+       <td>
+        Himalayan Weaves Studio
+       </td>
+       <td>
+        Women
+       </td>
+       <td>
+        Rs. 2,500.00
+       </td>
+       <td>
+        10
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="5"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p1.svg" width="56"/>
+        <span>
+         Handloom Dhaka Saree
+        </span>
+       </td>
+       <td>
+        Himalayan Weaves Studio
+       </td>
+       <td>
+        Women
+       </td>
+       <td>
+        Rs. 3,500.00
+       </td>
+       <td>
+        12
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="1"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p3.svg" width="56"/>
+        <span>
+         Woolen Shawl
+        </span>
+       </td>
+       <td>
+        Himalayan Weaves Studio
+       </td>
+       <td>
+        Accessories
+       </td>
+       <td>
+        Rs. 2,200.00
+       </td>
+       <td>
+        15
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="3"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p12.svg" width="56"/>
+        <span>
+         Felt Slippers
+        </span>
+       </td>
+       <td>
+        Kathmandu Soles
+       </td>
+       <td>
+        Footwear
+       </td>
+       <td>
+        Rs. 750.00
+       </td>
+       <td>
+        32
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="12"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p14.svg" width="56"/>
+        <span>
+         Hemp Canvas Belt
+        </span>
+       </td>
+       <td>
+        Kathmandu Soles
+       </td>
+       <td>
+        Accessories
+       </td>
+       <td>
+        Rs. 550.00
+       </td>
+       <td>
+        45
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="14"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p11.svg" width="56"/>
+        <span>
+         Leather Sandals
+        </span>
+       </td>
+       <td>
+        Kathmandu Soles
+       </td>
+       <td>
+        Footwear
+       </td>
+       <td>
+        Rs. 1,800.00
+       </td>
+       <td>
+        18
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="11"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p15.svg" width="56"/>
+        <span>
+         Lokta Paper Wallet
+        </span>
+       </td>
+       <td>
+        Kathmandu Soles
+       </td>
+       <td>
+        Accessories
+       </td>
+       <td>
+        Rs. 700.00
+       </td>
+       <td>
+        26
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="15"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p13.svg" width="56"/>
+        <span>
+         Recycled Rubber Sneakers
+        </span>
+       </td>
+       <td>
+        Kathmandu Soles
+       </td>
+       <td>
+        Footwear
+       </td>
+       <td>
+        Rs. 2,900.00
+       </td>
+       <td>
+        9
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="13"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p6.svg" width="56"/>
+        <span>
+         Classic Hemp Kurta
+        </span>
+       </td>
+       <td>
+        Newa Threads
+       </td>
+       <td>
+        Men
+       </td>
+       <td>
+        Rs. 1,500.00
+       </td>
+       <td>
+        20
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="6"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p8.svg" width="56"/>
+        <span>
+         Kids Cotton T-Shirt
+        </span>
+       </td>
+       <td>
+        Newa Threads
+       </td>
+       <td>
+        Kids
+       </td>
+       <td>
+        Rs. 600.00
+       </td>
+       <td>
+        40
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="8"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p9.svg" width="56"/>
+        <span>
+         Kids Woolen Sweater
+        </span>
+       </td>
+       <td>
+        Newa Threads
+       </td>
+       <td>
+        Kids
+       </td>
+       <td>
+        Rs. 1,400.00
+       </td>
+       <td>
+        14
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="9"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p7.svg" width="56"/>
+        <span>
+         Linen Shirt
+        </span>
+       </td>
+       <td>
+        Newa Threads
+       </td>
+       <td>
+        Men
+       </td>
+       <td>
+        Rs. 1,000.00
+       </td>
+       <td>
+        28
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="7"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p10.svg" width="56"/>
+        <span>
+         Upcycled Tote Bag
+        </span>
+       </td>
+       <td>
+        Newa Threads
+       </td>
+       <td>
+        Accessories
+       </td>
+       <td>
+        Rs. 900.00
+       </td>
+       <td>
+        35
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="10"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+      <tr>
+       <td class="cell-product">
+        <img alt="" height="56" src="../assets/img/p16.svg" width="56"/>
+        <span>
+         Wool Cap
+        </span>
+       </td>
+       <td>
+        Newa Threads
+       </td>
+       <td>
+        Men
+       </td>
+       <td>
+        Rs. 800.00
+       </td>
+       <td>
+        22
+       </td>
+       <td>
+        <span class="badge badge-delivered">
+         Active
+        </span>
+       </td>
+       <td>
+        <form data-static="demo" method="post">
+         <input name="product_id" type="hidden" value="16"/>
+         <input name="to" type="hidden" value="inactive"/>
+         <button class="btn btn-small btn-danger" type="submit">
+          Deactivate
+         </button>
+        </form>
+       </td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="../privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Shop | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <script src="assets/js/data.js">
+  </script>
+  <script src="assets/js/static.js">
+  </script>
+  <script defer="" src="assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-customer" data-page="products">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="index.html">
+     Thread
+     <span>
+      Craft
+     </span>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="products.html">
+        Shop
+       </a>
+      </li>
+      <li>
+       <a href="cart.html">
+        Cart
+        <span aria-label="0 items in cart" class="cart-badge">
+         0
+        </span>
+       </a>
+      </li>
+      <li>
+       <a href="login.html">
+        Login
+       </a>
+      </li>
+      <li>
+       <a href="register.html">
+        Register
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small btn-gold" href="vendor/register.html">
+        Become a Vendor
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    Shop all products
+   </h1>
+   <form aria-label="Search and filter products" class="filter-bar" data-static="demo" method="get" role="search">
+    <div class="grow">
+     <label for="q">
+      Search
+     </label>
+     <input id="q" name="q" placeholder="e.g. kurta, shawl, sandals" type="search" value=""/>
+    </div>
+    <div>
+     <label for="category">
+      Category
+     </label>
+     <select id="category" name="category">
+      <option value="0">
+       All categories
+      </option>
+      <option value="4">
+       Accessories
+      </option>
+      <option value="5">
+       Footwear
+      </option>
+      <option value="3">
+       Kids
+      </option>
+      <option value="1">
+       Men
+      </option>
+      <option value="2">
+       Women
+      </option>
+     </select>
+    </div>
+    <div>
+     <label for="sort">
+      Sort by
+     </label>
+     <select id="sort" name="sort">
+      <option selected="" value="newest">
+       Newest
+      </option>
+      <option value="price_asc">
+       Price: low to high
+      </option>
+      <option value="price_desc">
+       Price: high to low
+      </option>
+      <option value="popular">
+       Most viewed
+      </option>
+     </select>
+    </div>
+    <button class="btn" type="submit">
+     Apply filters
+    </button>
+   </form>
+   <p aria-live="polite" class="muted">
+    16 products found
+   </p>
+   <div class="grid" id="product-grid">
+    <article class="card product-card" data-category="1" data-created="1796308310" data-id="16" data-price="800" data-views="30">
+     <a class="card-img" href="product-16.html">
+      <img alt="Wool Cap, Men by Newa Threads" loading="lazy" src="assets/img/p16.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Men
+      </span>
+      <h3>
+       <a href="product-16.html">
+        Wool Cap
+       </a>
+      </h3>
+      <p class="muted small">
+       by Newa Threads
+      </p>
+      <p class="price">
+       Rs. 800.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="16"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="2" data-created="1796049110" data-id="5" data-price="2500" data-views="55">
+     <a class="card-img" href="product-5.html">
+      <img alt="Embroidered Dupatta, Women by Himalayan Weaves Studio" loading="lazy" src="assets/img/p5.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Women
+      </span>
+      <h3>
+       <a href="product-5.html">
+        Embroidered Dupatta
+       </a>
+      </h3>
+      <p class="muted small">
+       by Himalayan Weaves Studio
+      </p>
+      <p class="price">
+       Rs. 2,500.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="5"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="4" data-created="1795876310" data-id="15" data-price="700" data-views="45">
+     <a class="card-img" href="product-15.html">
+      <img alt="Lokta Paper Wallet, Accessories by Kathmandu Soles" loading="lazy" src="assets/img/p15.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Accessories
+      </span>
+      <h3>
+       <a href="product-15.html">
+        Lokta Paper Wallet
+       </a>
+      </h3>
+      <p class="muted small">
+       by Kathmandu Soles
+      </p>
+      <p class="price">
+       Rs. 700.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="15"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="4" data-created="1795530710" data-id="14" data-price="550" data-views="39">
+     <a class="card-img" href="product-14.html">
+      <img alt="Hemp Canvas Belt, Accessories by Kathmandu Soles" loading="lazy" src="assets/img/p14.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Accessories
+      </span>
+      <h3>
+       <a href="product-14.html">
+        Hemp Canvas Belt
+       </a>
+      </h3>
+      <p class="muted small">
+       by Kathmandu Soles
+      </p>
+      <p class="price">
+       Rs. 550.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="14"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="4" data-created="1795271510" data-id="10" data-price="900" data-views="119">
+     <a class="card-img" href="product-10.html">
+      <img alt="Upcycled Tote Bag, Accessories by Newa Threads" loading="lazy" src="assets/img/p10.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Accessories
+      </span>
+      <h3>
+       <a href="product-10.html">
+        Upcycled Tote Bag
+       </a>
+      </h3>
+      <p class="muted small">
+       by Newa Threads
+      </p>
+      <p class="price">
+       Rs. 900.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="10"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="5" data-created="1795012310" data-id="13" data-price="2900" data-views="106">
+     <a class="card-img" href="product-13.html">
+      <img alt="Recycled Rubber Sneakers, Footwear by Kathmandu Soles" loading="lazy" src="assets/img/p13.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Footwear
+      </span>
+      <h3>
+       <a href="product-13.html">
+        Recycled Rubber Sneakers
+       </a>
+      </h3>
+      <p class="muted small">
+       by Kathmandu Soles
+      </p>
+      <p class="price">
+       Rs. 2,900.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="13"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="3" data-created="1794839510" data-id="9" data-price="1400" data-views="50">
+     <a class="card-img" href="product-9.html">
+      <img alt="Kids Woolen Sweater, Kids by Newa Threads" loading="lazy" src="assets/img/p9.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Kids
+      </span>
+      <h3>
+       <a href="product-9.html">
+        Kids Woolen Sweater
+       </a>
+      </h3>
+      <p class="muted small">
+       by Newa Threads
+      </p>
+      <p class="price">
+       Rs. 1,400.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="9"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="5" data-created="1794666710" data-id="12" data-price="750" data-views="67">
+     <a class="card-img" href="product-12.html">
+      <img alt="Felt Slippers, Footwear by Kathmandu Soles" loading="lazy" src="assets/img/p12.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Footwear
+      </span>
+      <h3>
+       <a href="product-12.html">
+        Felt Slippers
+       </a>
+      </h3>
+      <p class="muted small">
+       by Kathmandu Soles
+      </p>
+      <p class="price">
+       Rs. 750.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="12"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="2" data-created="1794407510" data-id="4" data-price="1200" data-views="113">
+     <a class="card-img" href="product-4.html">
+      <img alt="Cotton Kurti, Women by Himalayan Weaves Studio" loading="lazy" src="assets/img/p4.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Women
+      </span>
+      <h3>
+       <a href="product-4.html">
+        Cotton Kurti
+       </a>
+      </h3>
+      <p class="muted small">
+       by Himalayan Weaves Studio
+      </p>
+      <p class="price">
+       Rs. 1,200.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="4"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="3" data-created="1794148310" data-id="8" data-price="600" data-views="73">
+     <a class="card-img" href="product-8.html">
+      <img alt="Kids Cotton T-Shirt, Kids by Newa Threads" loading="lazy" src="assets/img/p8.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Kids
+      </span>
+      <h3>
+       <a href="product-8.html">
+        Kids Cotton T-Shirt
+       </a>
+      </h3>
+      <p class="muted small">
+       by Newa Threads
+      </p>
+      <p class="price">
+       Rs. 600.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="8"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="4" data-created="1793975510" data-id="3" data-price="2200" data-views="97">
+     <a class="card-img" href="product-3.html">
+      <img alt="Woolen Shawl, Accessories by Himalayan Weaves Studio" loading="lazy" src="assets/img/p3.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Accessories
+      </span>
+      <h3>
+       <a href="product-3.html">
+        Woolen Shawl
+       </a>
+      </h3>
+      <p class="muted small">
+       by Himalayan Weaves Studio
+      </p>
+      <p class="price">
+       Rs. 2,200.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="3"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="1" data-created="1793716310" data-id="7" data-price="1000" data-views="88">
+     <a class="card-img" href="product-7.html">
+      <img alt="Linen Shirt, Men by Newa Threads" loading="lazy" src="assets/img/p7.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Men
+      </span>
+      <h3>
+       <a href="product-7.html">
+        Linen Shirt
+       </a>
+      </h3>
+      <p class="muted small">
+       by Newa Threads
+      </p>
+      <p class="price">
+       Rs. 1,000.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="7"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="1" data-created="1793457110" data-id="6" data-price="1500" data-views="135">
+     <a class="card-img" href="product-6.html">
+      <img alt="Classic Hemp Kurta, Men by Newa Threads" loading="lazy" src="assets/img/p6.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Men
+      </span>
+      <h3>
+       <a href="product-6.html">
+        Classic Hemp Kurta
+       </a>
+      </h3>
+      <p class="muted small">
+       by Newa Threads
+      </p>
+      <p class="price">
+       Rs. 1,500.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="6"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="5" data-created="1793370710" data-id="11" data-price="1800" data-views="143">
+     <a class="card-img" href="product-11.html">
+      <img alt="Leather Sandals, Footwear by Kathmandu Soles" loading="lazy" src="assets/img/p11.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Footwear
+      </span>
+      <h3>
+       <a href="product-11.html">
+        Leather Sandals
+       </a>
+      </h3>
+      <p class="muted small">
+       by Kathmandu Soles
+      </p>
+      <p class="price">
+       Rs. 1,800.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="11"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="4" data-created="1793284310" data-id="2" data-price="650" data-views="63">
+     <a class="card-img" href="product-2.html">
+      <img alt="Dhaka Topi, Accessories by Himalayan Weaves Studio" loading="lazy" src="assets/img/p2.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Accessories
+      </span>
+      <h3>
+       <a href="product-2.html">
+        Dhaka Topi
+       </a>
+      </h3>
+      <p class="muted small">
+       by Himalayan Weaves Studio
+      </p>
+      <p class="price">
+       Rs. 650.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="2"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+    <article class="card product-card" data-category="2" data-created="1793111510" data-id="1" data-price="3500" data-views="150">
+     <a class="card-img" href="product-1.html">
+      <img alt="Handloom Dhaka Saree, Women by Himalayan Weaves Studio" loading="lazy" src="assets/img/p1.svg"/>
+     </a>
+     <div class="card-body">
+      <span class="eyebrow">
+       Women
+      </span>
+      <h3>
+       <a href="product-1.html">
+        Handloom Dhaka Saree
+       </a>
+      </h3>
+      <p class="muted small">
+       by Himalayan Weaves Studio
+      </p>
+      <p class="price">
+       Rs. 3,500.00
+      </p>
+      <form data-static="cart-add" method="post">
+       <input name="action" type="hidden" value="add"/>
+       <input name="product_id" type="hidden" value="1"/>
+       <input name="qty" type="hidden" value="1"/>
+       <button class="btn btn-block" type="submit">
+        Add to cart
+       </button>
+      </form>
+     </div>
+    </article>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

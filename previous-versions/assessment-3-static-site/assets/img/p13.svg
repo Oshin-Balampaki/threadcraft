@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Recycled sneakers illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E3EDE9"/><stop offset="1" stop-color="#BFD8CF"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<ellipse cx="200" cy="352" rx="120" ry="10" fill="#256650" opacity=".12"/>
+<g fill="#FFFFFF" fill-opacity=".85" stroke="#256650" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M84 238 Q84 192 134 190 L190 214 Q248 234 304 244 Q326 250 326 274 V292 H84 Z"/><path d="M84 292 H326" fill="none"/><path d="M134 190 L134 238" fill="none"/></g>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#256650" opacity=".8">Recycled sneakers</text>
+</svg>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Platform reports | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <script src="../assets/js/data.js">
+  </script>
+  <script src="../assets/js/static.js">
+  </script>
+  <script defer="" src="../assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-admin" data-page="reports" data-require="admin">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="dashboard.html">
+     Thread
+     <span>
+      Craft
+     </span>
+     <small>
+      Admin
+     </small>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a href="dashboard.html">
+        Dashboard
+       </a>
+      </li>
+      <li>
+       <a href="products.html">
+        Products
+       </a>
+      </li>
+      <li>
+       <a href="orders.html">
+        Orders
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="reports.html">
+        Reports
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small" data-logout="" href="login.html">
+        Log out
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    Platform reports
+   </h1>
+   <form aria-label="Report date range" class="filter-bar" data-static="demo" method="get">
+    <div>
+     <label for="range">
+      Period
+     </label>
+     <select data-range-select="" id="range" name="range">
+      <option value="daily">
+       Daily (today)
+      </option>
+      <option value="weekly">
+       Weekly (7 days)
+      </option>
+      <option selected="" value="monthly">
+       Monthly (30 days)
+      </option>
+      <option value="custom">
+       Custom range
+      </option>
+     </select>
+    </div>
+    <div data-custom-dates="">
+     <label for="from">
+      From
+     </label>
+     <input id="from" name="from" type="date" value="2026-11-07"/>
+    </div>
+    <div data-custom-dates="">
+     <label for="to">
+      To
+     </label>
+     <input id="to" name="to" type="date" value="2026-12-06"/>
+    </div>
+    <button class="btn" type="submit">
+     Generate report
+    </button>
+   </form>
+   <p class="muted small">
+    Showing:
+    <strong>
+     Last 30 days
+    </strong>
+    (2026-11-07 to 2026-12-06)
+   </p>
+   <div class="stats">
+    <div class="stat">
+     <span class="stat-num">
+      8
+     </span>
+     <span>
+      Confirmed orders
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      16
+     </span>
+     <span>
+      Units sold
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      Rs. 20,300.00
+     </span>
+     <span>
+      Revenue
+     </span>
+    </div>
+   </div>
+   <div class="two-col">
+    <section class="section">
+     <h2>
+      Sales by vendor
+     </h2>
+     <div class="table-wrap">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          Vendor
+         </th>
+         <th scope="col">
+          Orders
+         </th>
+         <th scope="col">
+          Units
+         </th>
+         <th scope="col">
+          Revenue
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Newa Threads
+         </td>
+         <td>
+          4
+         </td>
+         <td>
+          10
+         </td>
+         <td>
+          Rs. 9,700.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Himalayan Weaves Studio
+         </td>
+         <td>
+          2
+         </td>
+         <td>
+          3
+         </td>
+         <td>
+          Rs. 5,350.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Kathmandu Soles
+         </td>
+         <td>
+          2
+         </td>
+         <td>
+          3
+         </td>
+         <td>
+          Rs. 5,250.00
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      Sales by category
+     </h2>
+     <div class="table-wrap">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          Category
+         </th>
+         <th scope="col">
+          Units
+         </th>
+         <th scope="col">
+          Revenue
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Men
+         </td>
+         <td>
+          5
+         </td>
+         <td>
+          Rs. 5,300.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Accessories
+         </td>
+         <td>
+          5
+         </td>
+         <td>
+          Rs. 5,200.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Footwear
+         </td>
+         <td>
+          2
+         </td>
+         <td>
+          Rs. 4,700.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Kids
+         </td>
+         <td>
+          3
+         </td>
+         <td>
+          Rs. 2,600.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Women
+         </td>
+         <td>
+          1
+         </td>
+         <td>
+          Rs. 2,500.00
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </section>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="../privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

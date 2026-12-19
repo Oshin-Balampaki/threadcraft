@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Vendor reports | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <script src="../assets/js/data.js">
+  </script>
+  <script src="../assets/js/static.js">
+  </script>
+  <script defer="" src="../assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-vendor" data-page="reports" data-require="vendor">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="dashboard.html">
+     Thread
+     <span>
+      Craft
+     </span>
+     <small>
+      Vendor
+     </small>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a href="dashboard.html">
+        Dashboard
+       </a>
+      </li>
+      <li>
+       <a href="products.html">
+        My Products
+       </a>
+      </li>
+      <li>
+       <a href="product-form.html">
+        Add Product
+       </a>
+      </li>
+      <li>
+       <a href="orders.html">
+        Orders
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="active" href="reports.html">
+        Reports
+       </a>
+      </li>
+      <li>
+       <a href="profile.html">
+        Business
+       </a>
+      </li>
+      <li>
+       <a href="../index.html">
+        View store
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small" data-logout="" href="login.html">
+        Log out
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    Reports
+   </h1>
+   <form aria-label="Report date range" class="filter-bar" data-static="demo" method="get">
+    <div>
+     <label for="range">
+      Period
+     </label>
+     <select data-range-select="" id="range" name="range">
+      <option value="daily">
+       Daily (today)
+      </option>
+      <option value="weekly">
+       Weekly (7 days)
+      </option>
+      <option selected="" value="monthly">
+       Monthly (30 days)
+      </option>
+      <option value="custom">
+       Custom range
+      </option>
+     </select>
+    </div>
+    <div data-custom-dates="">
+     <label for="from">
+      From
+     </label>
+     <input id="from" name="from" type="date" value="2026-11-07"/>
+    </div>
+    <div data-custom-dates="">
+     <label for="to">
+      To
+     </label>
+     <input id="to" name="to" type="date" value="2026-12-06"/>
+    </div>
+    <button class="btn" type="submit">
+     Generate report
+    </button>
+   </form>
+   <p class="muted small">
+    Showing:
+    <strong>
+     Last 30 days
+    </strong>
+    (2026-11-07 to 2026-12-06)
+   </p>
+   <div class="stats">
+    <div class="stat">
+     <span class="stat-num">
+      2
+     </span>
+     <span>
+      Products added
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      3
+     </span>
+     <span>
+      Products sold
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      Rs. 5,350.00
+     </span>
+     <span>
+      Sales revenue
+     </span>
+    </div>
+   </div>
+   <div class="two-col">
+    <section class="section">
+     <h2>
+      Items sold
+     </h2>
+     <div class="table-wrap">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          Product
+         </th>
+         <th scope="col">
+          Units
+         </th>
+         <th scope="col">
+          Revenue
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Woolen Shawl
+         </td>
+         <td>
+          1
+         </td>
+         <td>
+          Rs. 2,200.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Dhaka Topi
+         </td>
+         <td>
+          1
+         </td>
+         <td>
+          Rs. 650.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Embroidered Dupatta
+         </td>
+         <td>
+          1
+         </td>
+         <td>
+          Rs. 2,500.00
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      Most viewed products
+     </h2>
+     <div class="table-wrap">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          Product
+         </th>
+         <th scope="col">
+          Views
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Handloom Dhaka Saree
+         </td>
+         <td>
+          149
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Cotton Kurti
+         </td>
+         <td>
+          112
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Woolen Shawl
+         </td>
+         <td>
+          96
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Dhaka Topi
+         </td>
+         <td>
+          62
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Embroidered Dupatta
+         </td>
+         <td>
+          54
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+     <p class="muted small">
+      View counts are all-time totals.
+     </p>
+    </section>
+   </div>
+   <section class="section">
+    <h2>
+     Transaction report
+    </h2>
+    <div class="table-wrap">
+     <table>
+      <caption class="sr-only">
+       All transactions in the selected period
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Order
+        </th>
+        <th scope="col">
+         Date
+        </th>
+        <th scope="col">
+         Customer
+        </th>
+        <th scope="col">
+         Total
+        </th>
+        <th scope="col">
+         Status
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         #9
+        </td>
+        <td>
+         05 Dec 2026, 14:31
+        </td>
+        <td>
+         Rohan Thapa
+        </td>
+        <td>
+         Rs. 2,400.00
+        </td>
+        <td>
+         <span class="badge badge-pending">
+          Awaiting vendor
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         #7
+        </td>
+        <td>
+         03 Dec 2026, 14:31
+        </td>
+        <td>
+         Aarav Sharma
+        </td>
+        <td>
+         Rs. 2,500.00
+        </td>
+        <td>
+         <span class="badge badge-accepted">
+          Vendor accepted
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         #11
+        </td>
+        <td>
+         30 Nov 2026, 14:31
+        </td>
+        <td>
+         Sita Gurung
+        </td>
+        <td>
+         Rs. 3,500.00
+        </td>
+        <td>
+         <span class="badge badge-discarded">
+          Discarded by vendor
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td>
+         #4
+        </td>
+        <td>
+         27 Nov 2026, 14:31
+        </td>
+        <td>
+         Sita Gurung
+        </td>
+        <td>
+         Rs. 2,850.00
+        </td>
+        <td>
+         <span class="badge badge-delivered">
+          Delivered
+         </span>
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="../privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

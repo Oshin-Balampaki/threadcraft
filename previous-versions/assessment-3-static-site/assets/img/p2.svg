@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Dhaka topi illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2EBDD"/><stop offset="1" stop-color="#E2D3B5"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<ellipse cx="200" cy="352" rx="120" ry="10" fill="#6B5521" opacity=".12"/>
+<g fill="#FFFFFF" fill-opacity=".85" stroke="#6B5521" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M112 250 Q112 140 200 140 Q288 140 288 250 Z"/><path d="M100 250 H300 V270 H100 Z"/></g>
+<text x="200" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#6B5521" opacity=".8">Dhaka topi</text>
+</svg>

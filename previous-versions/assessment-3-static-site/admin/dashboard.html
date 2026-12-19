@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Admin dashboard | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <script src="../assets/js/data.js">
+  </script>
+  <script src="../assets/js/static.js">
+  </script>
+  <script defer="" src="../assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-admin" data-page="dashboard" data-require="admin">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="dashboard.html">
+     Thread
+     <span>
+      Craft
+     </span>
+     <small>
+      Admin
+     </small>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a aria-current="page" class="active" href="dashboard.html">
+        Dashboard
+       </a>
+      </li>
+      <li>
+       <a href="products.html">
+        Products
+       </a>
+      </li>
+      <li>
+       <a href="orders.html">
+        Orders
+       </a>
+      </li>
+      <li>
+       <a href="reports.html">
+        Reports
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small" data-logout="" href="login.html">
+        Log out
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    Platform overview
+   </h1>
+   <div class="stats">
+    <div class="stat">
+     <span class="stat-num">
+      3
+     </span>
+     <span>
+      Customers
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      3
+     </span>
+     <span>
+      Vendors
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      16
+     </span>
+     <span>
+      Active products
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      12
+     </span>
+     <span>
+      Total orders
+     </span>
+    </div>
+    <div class="stat">
+     <span class="stat-num">
+      Rs. 25,000.00
+     </span>
+     <span>
+      Confirmed sales
+     </span>
+    </div>
+   </div>
+   <div class="two-col">
+    <section class="section">
+     <h2>
+      Vendor performance
+     </h2>
+     <div class="table-wrap">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          Vendor
+         </th>
+         <th scope="col">
+          Orders
+         </th>
+         <th scope="col">
+          Revenue
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          Himalayan Weaves Studio
+         </td>
+         <td>
+          3
+         </td>
+         <td>
+          Rs. 10,050.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Newa Threads
+         </td>
+         <td>
+          4
+         </td>
+         <td>
+          Rs. 9,700.00
+         </td>
+        </tr>
+        <tr>
+         <td>
+          Kathmandu Soles
+         </td>
+         <td>
+          2
+         </td>
+         <td>
+          Rs. 5,250.00
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </section>
+    <section class="section">
+     <h2>
+      Latest orders
+     </h2>
+     <div class="table-wrap">
+      <table>
+       <thead>
+        <tr>
+         <th scope="col">
+          Order
+         </th>
+         <th scope="col">
+          Customer
+         </th>
+         <th scope="col">
+          Vendor
+         </th>
+         <th scope="col">
+          Status
+         </th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+         <td>
+          #12
+         </td>
+         <td>
+          Aarav Sharma
+         </td>
+         <td>
+          Newa Threads
+         </td>
+         <td>
+          <span class="badge badge-accepted">
+           Vendor accepted
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          #10
+         </td>
+         <td>
+          Aarav Sharma
+         </td>
+         <td>
+          Kathmandu Soles
+         </td>
+         <td>
+          <span class="badge badge-pending">
+           Awaiting vendor
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          #9
+         </td>
+         <td>
+          Rohan Thapa
+         </td>
+         <td>
+          Himalayan Weaves Studio
+         </td>
+         <td>
+          <span class="badge badge-pending">
+           Awaiting vendor
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          #8
+         </td>
+         <td>
+          Sita Gurung
+         </td>
+         <td>
+          Newa Threads
+         </td>
+         <td>
+          <span class="badge badge-delivered">
+           Collected
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          #7
+         </td>
+         <td>
+          Aarav Sharma
+         </td>
+         <td>
+          Himalayan Weaves Studio
+         </td>
+         <td>
+          <span class="badge badge-accepted">
+           Vendor accepted
+          </span>
+         </td>
+        </tr>
+        <tr>
+         <td>
+          #6
+         </td>
+         <td>
+          Rohan Thapa
+         </td>
+         <td>
+          Kathmandu Soles
+         </td>
+         <td>
+          <span class="badge badge-ready">
+           Ready for delivery
+          </span>
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </section>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="../privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>

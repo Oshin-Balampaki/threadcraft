@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Checkout | ThreadCraft
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A2E'/%3E%3Cpath d='M9 10h14M16 10v13' stroke='%23E94560' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <script src="assets/js/data.js">
+  </script>
+  <script src="assets/js/static.js">
+  </script>
+  <script defer="" src="assets/js/main.js">
+  </script>
+ </head>
+ <body class="area-customer" data-page="checkout" data-require="customer">
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="logo" href="index.html">
+     Thread
+     <span>
+      Craft
+     </span>
+    </a>
+    <button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" type="button">
+     Menu
+    </button>
+    <nav aria-label="Main navigation" id="main-nav">
+     <ul>
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="products.html">
+        Shop
+       </a>
+      </li>
+      <li>
+       <a href="cart.html">
+        Cart
+        <span aria-label="2 items in cart" class="cart-badge">
+         2
+        </span>
+       </a>
+      </li>
+      <li>
+       <a href="dashboard.html">
+        My Account
+       </a>
+      </li>
+      <li>
+       <a class="btn btn-small" data-logout="" href="login.html">
+        Log out
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container" id="main">
+   <h1>
+    Checkout
+   </h1>
+   <div class="two-col">
+    <form class="panel form-stack" data-static="checkout" method="post" novalidate="">
+     <fieldset>
+      <legend>
+       How would you like to receive your order?
+      </legend>
+      <label class="choice">
+       <input checked="" data-toggle-address="" name="delivery_method" type="radio" value="delivery"/>
+       Home delivery
+      </label>
+      <label class="choice">
+       <input data-toggle-address="" name="delivery_method" type="radio" value="collection"/>
+       Collect from the vendor
+      </label>
+     </fieldset>
+     <div id="address-box">
+      <label for="delivery_address">
+       Delivery address
+      </label>
+      <textarea id="delivery_address" maxlength="255" name="delivery_address" placeholder="Street, area, city" rows="3"></textarea>
+     </div>
+     <div class="notice">
+      <strong>
+       Payment: Cash on delivery.
+      </strong>
+      You pay when you receive or collect your order. Please do not enter any card or bank details on this site.
+     </div>
+     <button class="btn btn-lg" id="place-order" type="submit">
+      Place order (Rs. 2,150.00)
+     </button>
+    </form>
+    <aside aria-label="Order summary" class="panel">
+     <h2>
+      Order summary
+     </h2>
+     <ul class="summary" id="summary-list">
+     </ul>
+     <p class="summary-total">
+      <span>
+       Total
+      </span>
+      <strong id="summary-total">
+       Rs. 2,150.00
+      </strong>
+     </p>
+     <p class="muted small">
+      Items from different vendors are split into separate orders so each vendor can confirm theirs.
+     </p>
+    </aside>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <p>
+     <strong>
+      This is a fictitious business created for a university course (EC3352 Dynamic Web Programming, Nilai University).
+     </strong>
+     No real products are sold and no payment information is collected.
+    </p>
+    <p class="small">
+     <a href="privacy.html">
+      Privacy policy
+     </a>
+     ·
+            Product images on this site are original illustrations created for the project.
+            Design references:
+     <a href="https://www.w3.org/TR/WCAG20/">
+      WCAG 2.0
+     </a>
+     ,
+     <a href="https://owasp.org/Top10/">
+      OWASP Top 10
+     </a>
+     .
+    </p>
+    <p class="small">
+     © 2026 ThreadCraft · Oshin Balampaki (00022129)
+    </p>
+   </div>
+  </footer>
+ </body>
+</html>
